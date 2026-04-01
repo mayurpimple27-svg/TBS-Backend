@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="8bae3c9c-8238-4800-9612-0e36d6e858d8" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/app/src/main/java/ticket/booking/utils/userServiceUtil.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../QUIZZO/Backend/config/db.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../QUIZZO/Backend/controllers/resultController.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../QUIZZO/Backend/controllers/userController.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../QUIZZO/Backend/middelware/auth.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../QUIZZO/Backend/models/resultModel.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../QUIZZO/Backend/models/userModel.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../QUIZZO/Backend/package.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../QUIZZO/Backend/routes/resultRoutes.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../QUIZZO/Backend/routes/userRoutes.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../QUIZZO/Backend/server.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../QUIZZO/Frontend/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../QUIZZO/Frontend/README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../QUIZZO/Frontend/eslint.config.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../QUIZZO/Frontend/index.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../QUIZZO/Frontend/package.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../QUIZZO/Frontend/public/images/image.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../QUIZZO/Frontend/public/vite.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../QUIZZO/Frontend/src/App.jsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../QUIZZO/Frontend/src/assets/dummyStyles.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../QUIZZO/Frontend/src/assets/dummydata.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../QUIZZO/Frontend/src/assets/react.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../QUIZZO/Frontend/src/components/Navbar.jsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../QUIZZO/Frontend/src/index.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../QUIZZO/Frontend/src/main.jsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../QUIZZO/Frontend/src/pages/HomePage.jsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../QUIZZO/Frontend/vite.config.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../package.json" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="CopilotPersistence">
+    <persistenceIdMap>
+      <entry key="_D:/DEV/BASICS/SPRINGBOOT/TICKET BOOKING SYSTEM" value="3Bhg9Pg9fFjmGw2T6SssiIirWiS" />
+    </persistenceIdMap>
+  </component>
+  <component name="ExternalProjectsData">
+    <projectState path="$PROJECT_DIR$">
+      <ProjectState />
+    </projectState>
+  </component>
+  <component name="ExternalProjectsManager">
+    <system id="GRADLE">
+      <state>
+        <projects_view>
+          <tree_state>
+            <expand>
+              <path>
+                <item name="" type="6a2764b6:ExternalProjectsStructure$RootNode" />
+                <item name="TICKET BOOKING SYSTEM" type="f1a62948:ProjectNode" />
+              </path>
+            </expand>
+            <select />
+          </tree_state>
+        </projects_view>
+      </state>
+    </system>
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/../../.." />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;customColor&quot;: &quot;&quot;,
+  &quot;associatedIndex&quot;: 2
+}</component>
+  <component name="ProjectId" id="3Bhg9Pg9fFjmGw2T6SssiIirWiS" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Gradle.TICKET BOOKING SYSTEM [:app:ticket.booking.App.main()].executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "master",
+    "kotlin-language-version-configured": "true",
+    "nodejs_package_manager_path": "npm",
+    "project.structure.last.edited": "Modules",
+    "project.structure.proportion": "0.0",
+    "project.structure.side.proportion": "0.0",
+    "settings.editor.selected.configurable": "project.propCompiler",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="RunManager">
+    <configuration name="App" type="Application" factoryName="Application">
+      <option name="ALTERNATIVE_JRE_PATH" value="1.8" />
+      <option name="ALTERNATIVE_JRE_PATH_ENABLED" value="true" />
+      <option name="MAIN_CLASS_NAME" value="ticket.booking.App" />
+      <module name="TICKET_BOOKING_SYSTEM.app.main" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration default="true" type="JetRunConfigurationType">
+      <module name="TICKET BOOKING SYSTEM" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration default="true" type="KotlinStandaloneScriptRunConfigurationType">
+      <module name="TICKET BOOKING SYSTEM" />
+      <option name="filePath" />
+      <method v="2" />
+    </configuration>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="8bae3c9c-8238-4800-9612-0e36d6e858d8" name="Changes" comment="" />
+      <created>1774946565023</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1774946565023</updated>
+      <workItem from="1774946566948" duration="35000" />
+      <workItem from="1774946619066" duration="645000" />
+      <workItem from="1774964639742" duration="4281000" />
+      <workItem from="1774977130158" duration="1550000" />
+      <workItem from="1774981201105" duration="530000" />
+      <workItem from="1775024776450" duration="5352000" />
+      <workItem from="1775047769802" duration="2091000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="XSLT-Support.FileAssociations.UIState">
+    <expand />
+    <select />
+  </component>
+  <component name="github-copilot-workspace">
+    <instructionFileLocations>
+      <option value=".github/instructions" />
+    </instructionFileLocations>
+    <promptFileLocations>
+      <option value=".github/prompts" />
+    </promptFileLocations>
+  </component>
+</project>
